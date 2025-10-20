@@ -1,0 +1,50 @@
+.text-center{
+    text-align: center;
+}
+
+.card-container {
+width: 90%;
+display: flex;
+flex-direction: row;
+text-align: center;
+justify-content: space-between;
+margin: auto;
+}
+.card-container div {
+    border: 1px solid black;
+    margin: 10px;
+    border-radius: 5px;
+}
+.belowCard {
+    width: 80%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: auto;
+}
+.belowCard div {
+    width: 100%;
+    margin: 10px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .card-container {
+        display: flex;
+        flex-direction: column;
+    }
+    .card-container p {
+        width: 400px;
+    }
+        .belowCard {
+        display: flex;     
+        flex-direction: column;
+        }
+    .belowCard p {
+        width: 350px;
+    }
+
+}
